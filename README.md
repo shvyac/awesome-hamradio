@@ -80,7 +80,7 @@ Weak-signal and keyboard modes popular on HF and VHF.
 - [M17 Project](https://m17project.org/) - Open-source digital radio protocol for VHF/UHF voice and data (Codec 2), with open hardware and gateway software.
 - [OpenRTX](https://openrtx.org/) ![GitHub stars](https://img.shields.io/github/stars/OpenRTX/OpenRTX?style=flat&label=%E2%AD%90) ![Last commit](https://img.shields.io/github/last-commit/OpenRTX/OpenRTX?style=flat) - Modular open-source firmware for handheld radios (e.g. TYT MD-380/390, Module17) with native M17 support. ([GitHub](https://github.com/OpenRTX/OpenRTX))
 - [ft8_lib](https://github.com/kgoba/ft8_lib) ![GitHub stars](https://img.shields.io/github/stars/kgoba/ft8_lib?style=flat&label=%E2%AD%90) ![Last commit](https://img.shields.io/github/last-commit/kgoba/ft8_lib?style=flat) - Lightweight C library for FT8 encoding/decoding.
-- [Morse Code World](https://morsecodeworld.com/) - Browser-based Morse encoder/decoder (text, audio, photos).
+- [Morse Code Translator](https://translatorcodemorse.com/) - Browser-based Morse encoder/decoder (text, audio, photos).
 - [Online Morse Code](https://onlinemorsecode.com/) - Free browser-based Morse code translator with adjustable-speed CW audio, WAV download, audio decoding, printable chart and learning guides.
 
 ---

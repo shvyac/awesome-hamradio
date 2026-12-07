@@ -82,6 +82,7 @@ Weak-signal and keyboard modes popular on HF and VHF.
 - [ft8_lib](https://github.com/kgoba/ft8_lib) ![GitHub stars](https://img.shields.io/github/stars/kgoba/ft8_lib?style=flat&label=%E2%AD%90) ![Last commit](https://img.shields.io/github/last-commit/kgoba/ft8_lib?style=flat) - Lightweight C library for FT8 encoding/decoding.
 - [Morse Code World](https://morsecodeworld.com/) - Browser-based Morse encoder/decoder (text, audio, photos).
 - [Online Morse Code](https://onlinemorsecode.com/) - Free browser-based Morse code translator with adjustable-speed CW audio, WAV download, audio decoding, printable chart and learning guides.
+- [Morse Code Translator](https://morse-code-translator.org/) - Free browser translator for text→Morse and Morse→text, with adjustable-speed CW audio, WAV download, an audio-file decoder, and ITU timing reference for straight-key and bug practice.
 
 ---
 

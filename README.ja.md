@@ -63,6 +63,7 @@
 - [SoapySDR（英語）](https://github.com/pothosware/SoapySDR) ![GitHub stars](https://img.shields.io/github/stars/pothosware/SoapySDR?style=flat&label=%E2%AD%90) ![Last commit](https://img.shields.io/github/last-commit/pothosware/SoapySDR?style=flat) - ベンダー非依存の SDR サポートライブラリ（ハードウェア抽象化）。
 - [RTL-SDR Blog（英語）](https://www.rtl-sdr.com/) - 安価な RTL2832U ドングル周辺のニュース・チュートリアル・ドライバ。
 - [Osmocom rtl-sdr（英語）](https://osmocom.org/projects/rtl-sdr/wiki) - 定番の RTL2832U オープンソース SDR スタック。
+- [SkyDial（英語）](https://skydialradio.com) - 世界中の公開 KiwiSDR 受信機をブラウザやスマホで聴ける無料の Web アプリ。アカウント不要。
 
 ---
 

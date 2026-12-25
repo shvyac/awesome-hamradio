@@ -38,6 +38,7 @@
 - [ARRL（英語）](https://www.arrl.org/) - 米国の全国団体。試験学習、LoTW、コンテスト、QST など。
 - [JARL（日本アマチュア無線連盟）](https://www.jarl.org/) - 日本の全国団体（[English](https://www.jarl.org/English/)）。
 - [ITU 地上業務関連（英語）](https://www.itu.int/en/ITU-R/terrestrial/Pages/default.aspx) - 国際無線通信規則におけるアマチュア業務の文脈。
+- [Ham Exam Trainer（英語）](https://radiobook.ca/trainer/) - カナダと米国のアマチュア無線資格試験向け無料練習ツール。
 
 ---
 
@@ -81,6 +82,7 @@ HF／VHF で人気の弱信号・キーボード系モード。
 - [OpenRTX（英語）](https://openrtx.org/) ![GitHub stars](https://img.shields.io/github/stars/OpenRTX/OpenRTX?style=flat&label=%E2%AD%90) ![Last commit](https://img.shields.io/github/last-commit/OpenRTX/OpenRTX?style=flat) - ハンディ機（TYT MD-380／390、Module17 など）向けのモジュール型オープンソース・ファームウェア。M17 をネイティブにサポート。（[GitHub](https://github.com/OpenRTX/OpenRTX)）
 - [ft8_lib（英語）](https://github.com/kgoba/ft8_lib) ![GitHub stars](https://img.shields.io/github/stars/kgoba/ft8_lib?style=flat&label=%E2%AD%90) ![Last commit](https://img.shields.io/github/last-commit/kgoba/ft8_lib?style=flat) - FT8 エンコード／デコード向け軽量 C ライブラリ。
 - [Morse Code World（英語）](https://morsecodeworld.com/) - ブラウザ上のモールス符号化／復号（テキスト・音声・画像）。
+- [CWTrainerZero（英語）](https://github.com/gregweir/CWTrainerZero) - Linux 搭載 Cardputer Zero 向けのオフライン・モールス受信練習。
 
 ---
 
@@ -147,6 +149,7 @@ Automatic Packet Reporting System と関連 TNC。
 - [PSK Reporter（英語）](https://pskreporter.info/) - デジタルモードのほぼリアルタイム受信レポート。アンテナ・伝搬の確認に便利。
 - [VOACAP Online（英語）](https://www.voacap.com/hf/) - HF 伝搬予測（地点間・カバレッジ）。
 - [NOAA SWPC（英語）](https://www.swpc.noaa.gov/) - 米国海洋大気庁の宇宙天気予報センター。HF に影響する太陽・地磁気の予報・警報・指数。
+- [RadioBook Antenna Workshop（英語）](https://radiobook.ca/antennas/) - ブラウザで動く無料のアンテナ・給電線設計支援ツール（公開ベータ版）。
 
 ---
 

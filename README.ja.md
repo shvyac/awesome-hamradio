@@ -172,7 +172,7 @@ Automatic Packet Reporting System と関連 TNC。
 
 - [HamAlert（英語）](https://hamalert.org/) - DX クラスタ、RBN、SOTA／POTA、WWFF、PSK Reporter などからの設定可能なアラート。
 - [DX Summit（英語）](https://www.dxsummit.fi/) - 人気の Web DX クラスタ。
-- [SpotMasterDX（英語）](https://spotmasterdx.com/) - Windows 用の無料 DX クラスタクライアント。コールサイン・プリフィックス・エンティティをウォッチパネルに固定、NG3K カレンダーから DXpedition を日付付きで追加、ポップアップと音で通知、LoTW ユーザーを強調表示。コード署名済み、ブラウザでライブデモあり。
+- [SpotMasterDX（英語）](https://spotmasterdx.com/) - Windows 用の無料 DX クラスタクライアント。コールサイン・プリフィックス・エンティティをウォッチパネルに固定、DXpedition を日付付きで追加、ポップアップと音で通知、LoTW ユーザーを強調表示。コード署名済み、ブラウザでライブデモあり。
 - [Reverse Beacon Network（RBN）（英語）](https://www.reversebeacon.net/) - スキマーベースの CW／RTTY スポット網。
 - [SOTAWatch（英語）](https://sotawatch.sota.org.uk/) - Summits on the Air のスポット。
 - [Parks on the Air（POTA）（英語）](https://parksontheair.com/) - 公園アクティベーションとスポットツール。

@@ -173,6 +173,7 @@ Automatic Packet Reporting System and related TNCs.
 
 - [HamAlert](https://hamalert.org/) - Configurable alerts from DX cluster, RBN, SOTA/POTA, WWFF, PSK Reporter, and more.
 - [DX Summit](https://www.dxsummit.fi/) - Popular web DX cluster.
+- [SpotMasterDX](https://spotmasterdx.com/) - Free Windows DX cluster client: pin calls, prefixes or countries to a watch panel, add DXpeditions from the NG3K calendar with their dates, pop-up and sound alerts, LoTW users highlighted; code-signed, with a live browser demo.
 - [Reverse Beacon Network (RBN)](https://www.reversebeacon.net/) - Skimmer-based CW / RTTY spotting network.
 - [SOTAWatch](https://sotawatch.sota.org.uk/) - Summits on the Air spotting.
 - [Parks on the Air (POTA)](https://parksontheair.com/) - Parks activation program and spotting tools.

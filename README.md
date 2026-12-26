@@ -63,6 +63,7 @@ Receive (and often transmit) software and hardware ecosystems.
 - [SoapySDR](https://github.com/pothosware/SoapySDR) ![GitHub stars](https://img.shields.io/github/stars/pothosware/SoapySDR?style=flat&label=%E2%AD%90) ![Last commit](https://img.shields.io/github/last-commit/pothosware/SoapySDR?style=flat) - Vendor- and platform-neutral SDR support library (hardware abstraction).
 - [RTL-SDR Blog](https://www.rtl-sdr.com/) - News, tutorials, and drivers around low-cost RTL2832U dongles.
 - [Osmocom rtl-sdr](https://osmocom.org/projects/rtl-sdr/wiki) - Classic open-source RTL2832U SDR stack.
+- [SkyDial](https://skydialradio.com) - Free web app for listening to public KiwiSDR receivers worldwide from a browser or phone, no account needed.
 
 ---
 

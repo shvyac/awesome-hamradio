@@ -38,6 +38,7 @@ National and international bodies; start here for rules, exams, and advocacy.
 - [ARRL](https://www.arrl.org/) - US national association; licensing study, LoTW, contests, QST.
 - [JARL (Japan Amateur Radio League)](https://www.jarl.org/) - Japan’s national society ([English](https://www.jarl.org/English/)).
 - [ITU Amateur Service](https://www.itu.int/en/ITU-R/terrestrial/Pages/default.aspx) - International Radio Regulations context for the amateur service.
+- [Ham Exam Trainer](https://radiobook.ca/trainer/) - Free Canadian and U.S. amateur radio exam practice.
 
 ---
 
@@ -83,6 +84,7 @@ Weak-signal and keyboard modes popular on HF and VHF.
 - [ft8_lib](https://github.com/kgoba/ft8_lib) ![GitHub stars](https://img.shields.io/github/stars/kgoba/ft8_lib?style=flat&label=%E2%AD%90) ![Last commit](https://img.shields.io/github/last-commit/kgoba/ft8_lib?style=flat) - Lightweight C library for FT8 encoding/decoding.
 - [Morse Code World](https://morsecodeworld.com/) - Browser-based Morse encoder/decoder (text, audio, photos).
 - [Online Morse Code](https://onlinemorsecode.com/) - Free browser-based Morse code translator with adjustable-speed CW audio, WAV download, audio decoding, printable chart and learning guides.
+- [CWTrainerZero](https://github.com/gregweir/CWTrainerZero) - Offline Morse copying practice for the Linux Cardputer Zero.
 
 ---
 
@@ -150,6 +152,7 @@ Automatic Packet Reporting System and related TNCs.
 - [PSK Reporter](https://pskreporter.info/) - Near-real-time digimode reception reports — great for checking antennas and propagation.
 - [VOACAP Online](https://www.voacap.com/hf/) - HF propagation prediction (Point-to-Point and coverage tools).
 - [NOAA SWPC](https://www.swpc.noaa.gov/) - Official space-weather forecasts, alerts, and solar / geomagnetic indices relevant to HF.
+- [RadioBook Antenna Workshop](https://radiobook.ca/antennas/) - Free browser-based antenna and feedline planning tools (public beta).
 
 ---
 

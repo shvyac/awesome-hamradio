@@ -153,6 +153,7 @@ Automatic Packet Reporting System and related TNCs.
 - [VOACAP Online](https://www.voacap.com/hf/) - HF propagation prediction (Point-to-Point and coverage tools).
 - [NOAA SWPC](https://www.swpc.noaa.gov/) - Official space-weather forecasts, alerts, and solar / geomagnetic indices relevant to HF.
 - [RadioBook Antenna Workshop](https://radiobook.ca/antennas/) - Free browser-based antenna and feedline planning tools (public beta).
+- [Fallback Atlas RF Calculator](https://fallbackatlas.com/rf-calculator/) - Free browser calculator for the 4/3 Earth radio horizon, coax feedline loss (RG-58, RG-8X, RG-213, LMR-240, LMR-400) and ERP/EIRP at VHF, UHF and 915 MHz.
 
 ---
 

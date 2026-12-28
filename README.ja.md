@@ -149,6 +149,7 @@ Automatic Packet Reporting System と関連 TNC。
 - [AntennaSim（英語）](https://ea1fuo.github.io/AntennaSim/) ![](https://shvyac.github.io/b/EA1FUO/AntennaSim.svg) - ブラウザで動く無料の NEC2 アンテナシミュレーター（2026 年登場）。3D 放射パターン、SWR／インピーダンス／スミスチャート、最適化、NanoVNA の .s1p 重ね表示に対応。WebAssembly 単体または Docker で動作。（[GitHub](https://github.com/EA1FUO/AntennaSim)）
 - [NanoVNA-Saver（英語）](https://github.com/NanoVNA-Saver/nanovna-saver) ![](https://shvyac.github.io/b/NanoVNA-Saver/nanovna-saver.svg) - NanoVNA の測定データを取得・表示・保存するクロスプラットフォームのデスクトップアプリ（スミスチャート、SWR、リターンロス、校正、Touchstone 出力）。
 - [PSK Reporter（英語）](https://pskreporter.info/) - デジタルモードのほぼリアルタイム受信レポート。アンテナ・伝搬の確認に便利。
+- [DXLook（日本語対応）](https://dxlook.com/?lang=ja) - PSK Reporter、WSPRnet、RBN、DX クラスタのスポットを地図に表示する無料の Web アプリ（HF／VHF）。MUF、VOACAP、宇宙天気も確認可能。アカウント不要。
 - [VOACAP Online（英語）](https://www.voacap.com/hf/) - HF 伝搬予測（地点間・カバレッジ）。
 - [NOAA SWPC（英語）](https://www.swpc.noaa.gov/) - 米国海洋大気庁の宇宙天気予報センター。HF に影響する太陽・地磁気の予報・警報・指数。
 - [RadioBook Antenna Workshop（英語）](https://radiobook.ca/antennas/) - ブラウザで動く無料のアンテナ・給電線設計支援ツール（公開ベータ版）。

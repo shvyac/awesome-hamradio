@@ -150,6 +150,7 @@ Automatic Packet Reporting System and related TNCs.
 - [AntennaSim](https://ea1fuo.github.io/AntennaSim/) ![](https://shvyac.github.io/b/EA1FUO/AntennaSim.svg) - Free browser-based NEC2 antenna simulator (new in 2026): 3D radiation patterns, SWR / impedance / Smith charts, optimizer, NanoVNA .s1p overlay; runs fully in WebAssembly or via Docker. ([GitHub](https://github.com/EA1FUO/AntennaSim))
 - [NanoVNA-Saver](https://github.com/NanoVNA-Saver/nanovna-saver) ![](https://shvyac.github.io/b/NanoVNA-Saver/nanovna-saver.svg) - Cross-platform desktop app for capturing, displaying, and saving NanoVNA sweeps (Smith chart, SWR, return loss, calibration, Touchstone export).
 - [PSK Reporter](https://pskreporter.info/) - Near-real-time digimode reception reports — great for checking antennas and propagation.
+- [DXLook](https://dxlook.com/) - Free web map of HF / VHF spots from PSK Reporter, WSPRnet, RBN, and DX clusters, with MUF, VOACAP, and space-weather views; no account needed.
 - [VOACAP Online](https://www.voacap.com/hf/) - HF propagation prediction (Point-to-Point and coverage tools).
 - [NOAA SWPC](https://www.swpc.noaa.gov/) - Official space-weather forecasts, alerts, and solar / geomagnetic indices relevant to HF.
 - [RadioBook Antenna Workshop](https://radiobook.ca/antennas/) - Free browser-based antenna and feedline planning tools (public beta).

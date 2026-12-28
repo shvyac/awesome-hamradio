@@ -188,6 +188,7 @@ Automatic Packet Reporting System と関連 TNC。
 - [FFTW（英語）](https://www.fftw.org/) ![](https://shvyac.github.io/b/FFTW/fftw3.svg) - 高速フーリエ変換ライブラリ。（[GitHub](https://github.com/FFTW/fftw3)）
 - [Kiss FFT（英語）](https://github.com/mborgerding/kissfft) ![](https://shvyac.github.io/b/mborgerding/kissfft.svg) - 小さく単純な FFT 実装。
 - [RtAudio（英語）](https://www.music.mcgill.ca/~gary/rtaudio/) ![](https://shvyac.github.io/b/thestk/rtaudio.svg) - クロスプラットフォームのリアルタイム音声 I/O API。（[GitHub](https://github.com/thestk/rtaudio)）
+- [kym-rf-math（英語）](https://github.com/Kymopsis/rf-math) - RF 計算式の MIT ライセンスライブラリ（JavaScript／Python、検証テスト付き）。VSWR／リターンロス、dBm／W／V 換算、同軸インピーダンス、アッテネーター、自由空間損失、リンクバジェットに対応。（[ブラウザ版計算ツール](https://kymopsis.com/tools/)）
 
 ---
 

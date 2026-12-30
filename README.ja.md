@@ -155,6 +155,7 @@ Automatic Packet Reporting System と関連 TNC。
 - [NOAA SWPC（英語）](https://www.swpc.noaa.gov/) - 米国海洋大気庁の宇宙天気予報センター。HF に影響する太陽・地磁気の予報・警報・指数。
 - [RadioBook Antenna Workshop（英語）](https://radiobook.ca/antennas/) - ブラウザで動く無料のアンテナ・給電線設計支援ツール（公開ベータ版）。
 - [Fallback Atlas RF Calculator（英語）](https://fallbackatlas.com/rf-calculator/) - 4/3 地球モデルの電波見通し距離、同軸給電線の損失（RG-58、RG-8X、RG-213、LMR-240、LMR-400）、VHF・UHF・915 MHz の ERP／EIRP を計算する無料のブラウザ計算ツール。
+- [AetherWeather (RealAether)（英語）](https://geebs369.github.io/realaether/) ![](https://shvyac.github.io/b/Geebs369/realaether.svg) - NOAA SWPCのKp・太陽風・フレア、オーロラ見通し、ISS通過、流星群をまとめた無料の公開ダッシュボード。HF / VHF の伝搬判断の確認用。Sky Companion（スマートフォン向けウェブアプリ、https://geebs369.github.io/realaether/sky/）も含む。（[GitHub](https://github.com/Geebs369/realaether)）
 
 ---
 

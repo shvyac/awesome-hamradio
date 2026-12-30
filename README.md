@@ -156,6 +156,7 @@ Automatic Packet Reporting System and related TNCs.
 - [NOAA SWPC](https://www.swpc.noaa.gov/) - Official space-weather forecasts, alerts, and solar / geomagnetic indices relevant to HF.
 - [RadioBook Antenna Workshop](https://radiobook.ca/antennas/) - Free browser-based antenna and feedline planning tools (public beta).
 - [Fallback Atlas RF Calculator](https://fallbackatlas.com/rf-calculator/) - Free browser calculator for the 4/3 Earth radio horizon, coax feedline loss (RG-58, RG-8X, RG-213, LMR-240, LMR-400) and ERP/EIRP at VHF, UHF and 915 MHz.
+- [AetherWeather (RealAether)](https://geebs369.github.io/realaether/) ![](https://shvyac.github.io/b/Geebs369/realaether.svg) - Free public dashboard of NOAA SWPC Kp, solar wind, flares, aurora outlook, ISS passes, and meteor showers, useful as a quick space-weather check for HF / VHF planning. Includes Sky Companion, a phone web app (https://geebs369.github.io/realaether/sky/). ([GitHub](https://github.com/Geebs369/realaether))
 
 ---
 

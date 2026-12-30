@@ -194,6 +194,7 @@ Automatic Packet Reporting System と関連 TNC。
 - [Kiss FFT（英語）](https://github.com/mborgerding/kissfft) ![](https://shvyac.github.io/b/mborgerding/kissfft.svg) - 小さく単純な FFT 実装。
 - [RtAudio（英語）](https://www.music.mcgill.ca/~gary/rtaudio/) ![](https://shvyac.github.io/b/thestk/rtaudio.svg) - クロスプラットフォームのリアルタイム音声 I/O API。（[GitHub](https://github.com/thestk/rtaudio)）
 - [kym-rf-math（英語）](https://github.com/Kymopsis/rf-math) ![](https://shvyac.github.io/b/Kymopsis/rf-math.svg) - RF 計算式の MIT ライセンスライブラリ（JavaScript／Python、検証テスト付き）。VSWR／リターンロス、dBm／W／V 換算、同軸インピーダンス、アッテネーター、自由空間損失、リンクバジェットに対応。（[ブラウザ版計算ツール](https://kymopsis.com/tools/)）
+- [koch-morse-data（英語）](https://github.com/simplemorse/koch-morse-data) ![](https://shvyac.github.io/b/simplemorse/koch-morse-data.svg) - モールス練習ソフト作成向けのパブリックドメイン（CC0）データ。Koch 法のレッスン順、各文字の符号、レッスン別の練習用単語（JSON／CSV）。
 
 ---
 

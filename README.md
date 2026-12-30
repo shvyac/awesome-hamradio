@@ -192,7 +192,7 @@ Useful when building your own demodulators, SDR apps, or audio tools.
 - [FFTW](https://www.fftw.org/) ![](https://shvyac.github.io/b/FFTW/fftw3.svg) - Fast Fourier Transform library. ([GitHub](https://github.com/FFTW/fftw3))
 - [Kiss FFT](https://github.com/mborgerding/kissfft) ![](https://shvyac.github.io/b/mborgerding/kissfft.svg) - Small, simple FFT implementation.
 - [RtAudio](https://www.music.mcgill.ca/~gary/rtaudio/) ![](https://shvyac.github.io/b/thestk/rtaudio.svg) - Cross-platform realtime audio I/O API. ([GitHub](https://github.com/thestk/rtaudio))
-- [kym-rf-math](https://github.com/Kymopsis/rf-math) - MIT-licensed RF formulas in plain JavaScript and Python, with reference tests: VSWR / return loss, dBm / watts / volts, coax impedance, attenuator pads, free-space path loss, and link budget. ([Browser calculators](https://kymopsis.com/tools/))
+- [kym-rf-math](https://github.com/Kymopsis/rf-math) ![](https://shvyac.github.io/b/Kymopsis/rf-math.svg) - MIT-licensed RF formulas in plain JavaScript and Python, with reference tests: VSWR / return loss, dBm / watts / volts, coax impedance, attenuator pads, free-space path loss, and link budget. ([Browser calculators](https://kymopsis.com/tools/))
 
 ---
 

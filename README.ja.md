@@ -153,6 +153,7 @@ Automatic Packet Reporting System と関連 TNC。
 - [VOACAP Online（英語）](https://www.voacap.com/hf/) - HF 伝搬予測（地点間・カバレッジ）。
 - [NOAA SWPC（英語）](https://www.swpc.noaa.gov/) - 米国海洋大気庁の宇宙天気予報センター。HF に影響する太陽・地磁気の予報・警報・指数。
 - [RadioBook Antenna Workshop（英語）](https://radiobook.ca/antennas/) - ブラウザで動く無料のアンテナ・給電線設計支援ツール（公開ベータ版）。
+- [Fallback Atlas RF Calculator（英語）](https://fallbackatlas.com/rf-calculator/) - 4/3 地球モデルの電波見通し距離、同軸給電線の損失（RG-58、RG-8X、RG-213、LMR-240、LMR-400）、VHF・UHF・915 MHz の ERP／EIRP を計算する無料のブラウザ計算ツール。
 
 ---
 
@@ -190,7 +191,7 @@ Automatic Packet Reporting System と関連 TNC。
 - [FFTW（英語）](https://www.fftw.org/) ![](https://shvyac.github.io/b/FFTW/fftw3.svg) - 高速フーリエ変換ライブラリ。（[GitHub](https://github.com/FFTW/fftw3)）
 - [Kiss FFT（英語）](https://github.com/mborgerding/kissfft) ![](https://shvyac.github.io/b/mborgerding/kissfft.svg) - 小さく単純な FFT 実装。
 - [RtAudio（英語）](https://www.music.mcgill.ca/~gary/rtaudio/) ![](https://shvyac.github.io/b/thestk/rtaudio.svg) - クロスプラットフォームのリアルタイム音声 I/O API。（[GitHub](https://github.com/thestk/rtaudio)）
-- [kym-rf-math（英語）](https://github.com/Kymopsis/rf-math) - RF 計算式の MIT ライセンスライブラリ（JavaScript／Python、検証テスト付き）。VSWR／リターンロス、dBm／W／V 換算、同軸インピーダンス、アッテネーター、自由空間損失、リンクバジェットに対応。（[ブラウザ版計算ツール](https://kymopsis.com/tools/)）
+- [kym-rf-math（英語）](https://github.com/Kymopsis/rf-math) ![](https://shvyac.github.io/b/Kymopsis/rf-math.svg) - RF 計算式の MIT ライセンスライブラリ（JavaScript／Python、検証テスト付き）。VSWR／リターンロス、dBm／W／V 換算、同軸インピーダンス、アッテネーター、自由空間損失、リンクバジェットに対応。（[ブラウザ版計算ツール](https://kymopsis.com/tools/)）
 
 ---
 

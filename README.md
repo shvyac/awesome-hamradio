@@ -61,6 +61,7 @@ Receive (and often transmit) software and hardware ecosystems.
 - [Gqrx](https://www.gqrx.dk/) ![](https://shvyac.github.io/b/gqrx-sdr/gqrx.svg) - Open-source SDR receiver powered by GNU Radio and Qt. ([GitHub](https://github.com/gqrx-sdr/gqrx))
 - [CubicSDR](https://cubicsdr.com/) ![](https://shvyac.github.io/b/cjcliffe/CubicSDR.svg) - Cross-platform SDR application. ([GitHub](https://github.com/cjcliffe/CubicSDR))
 - [OpenWebRX+](https://fms.komkon.org/OWRX/) ![](https://shvyac.github.io/b/luarvique/openwebrx.svg) - Extended fork of OpenWebRX: browser-based multi-user SDR receiver with many built-in decoders. ([GitHub](https://github.com/luarvique/openwebrx))
+- [SDROxide](https://github.com/dividebysandwich/sdroxide) ![](https://shvyac.github.io/b/new.svg) ![](https://shvyac.github.io/b/dividebysandwich/sdroxide.svg) - Open-source native SDR client written in Rust for many radios (CAT, TCI, HPSDR, RTL-SDR, SoapySDR, SDRplay), with a web remote UI (WASM), built-in FT8 / RTTY / PSK / SSTV / FreeDV, CW skimmer, logbook, Winlink and satellite mode.
 - [Antennaut](https://antennaut.com) - Free SDR receiver with nearly 300 decoders (FT8, APRS, DMR, ADS-B, satellites and more), a logbook and maps; works offline in Chrome / Edge or as a Windows / macOS / Linux app.
 - [SoapySDR](https://github.com/pothosware/SoapySDR) ![](https://shvyac.github.io/b/pothosware/SoapySDR.svg) - Vendor- and platform-neutral SDR support library (hardware abstraction).
 - [RTL-SDR Blog](https://www.rtl-sdr.com/) - News, tutorials, and drivers around low-cost RTL2832U dongles.
@@ -74,12 +75,13 @@ Receive (and often transmit) software and hardware ecosystems.
 Weak-signal and keyboard modes popular on HF and VHF.
 
 - [WSJT-X](https://wsjtx.github.io/wsjtx/) ![](https://shvyac.github.io/b/WSJTX/wsjtx.svg) - Official home of FT8, FT4, WSPR, JT65, Q65, MSK144, and related modes (K1JT / WSJT Development Team); 3.x series (since 2026) adds parallel FT8 decoding and full-duplex operation. ([Downloads](https://wsjtx.github.io/wsjtx/downloads.html)) · ([GitHub](https://github.com/WSJTX/wsjtx))
+- [JTDX](https://github.com/jtdx-project/jtdx) ![](https://shvyac.github.io/b/new.svg) ![](https://shvyac.github.io/b/jtdx-project/jtdx.svg) - Popular open-source FT8 / FT4 / JT65 / JT9 decoder fork of WSJT-X, known for sensitive weak-signal decoding on crowded HF bands.
 - [FT4 / FT8 protocol paper (QEX)](https://wsjt.sourceforge.io/FT4_FT8_QEX.pdf) - Design notes for FT4 and FT8.
 - [JS8Call](https://js8call.com/) ![](https://shvyac.github.io/b/JS8Call-improved/JS8Call-improved.svg) - Keyboard messaging built on a robust FSK layer inspired by FT8; now developed by the JS8Call-Improved team (original repo archived), 3.x series. ([GitHub](https://github.com/JS8Call-improved/JS8Call-improved))
 - [MSHV](http://lz2hv.org/mshv) - Free, open-source (GPLv3) digital-mode software by LZ2HV for Windows and Linux; supports FT8/FT4, MSK144, Q65, JT65 and more, with multi-stream FT8 operation. ([SourceForge](https://sourceforge.net/projects/mshv/))
 - [fldigi](http://www.w1hkj.com/) - Multi-mode digital modem suite (PSK, RTTY, Olivia, CW, and more) by W1HKJ.
 - [FreeDV](https://freedv.org/) ![](https://shvyac.github.io/b/freedv/freedv-gui.svg) - Open-source HF digital voice over ordinary SSB rigs, including the ML-based RADE mode. ([GitHub](https://github.com/freedv/freedv-gui))
-- [FreeDATA](https://github.com/DJ2LS/FreeDATA) ![](https://shvyac.github.io/b/new.svg) ![](https://shvyac.github.io/b/DJ2LS/FreeDATA.svg) - Free, open-source multi-platform app for sending files and messages over HF using the codec2 data modems.
+- [FreeDATA](https://github.com/DJ2LS/FreeDATA) ![](https://shvyac.github.io/b/DJ2LS/FreeDATA.svg) - Free, open-source multi-platform app for sending files and messages over HF using the codec2 data modems.
 - [GridTracker](https://gridtracker.org/) - Companion map, alerts, and logging bridge for WSJT-X / JTDX style apps. ([Docs](https://docs.gridtracker.org/latest/))
 - [M17 Project](https://m17project.org/) - Open-source digital radio protocol for VHF/UHF voice and data (Codec 2), with open hardware and gateway software.
 - [OpenRTX](https://openrtx.org/) ![](https://shvyac.github.io/b/OpenRTX/OpenRTX.svg) - Modular open-source firmware for handheld radios (e.g. TYT MD-380/390, Module17) with native M17 support. ([GitHub](https://github.com/OpenRTX/OpenRTX))
@@ -113,7 +115,8 @@ Station logs, electronic QSL, and award tracking.
 - [Hamlib](https://hamlib.github.io/) ![](https://shvyac.github.io/b/Hamlib/Hamlib.svg) - Portable radio-control library and `rigctl` / `rigctld` daemons used by many apps. ([GitHub](https://github.com/Hamlib/Hamlib))
 - [flrig](http://www.w1hkj.com/) - Rig-control companion to fldigi (XML-RPC / CAT).
 - [qdmr](https://dm3mat.de/software/qdmr/) ![](https://shvyac.github.io/b/hmatuschek/qdmr.svg) - Open-source codeplug editor / programmer for many low-cost DMR (and M17) radios on Linux, macOS, and Windows. ([GitHub](https://github.com/hmatuschek/qdmr))
-- [SvxLink](https://github.com/sm0svx/svxlink) ![](https://shvyac.github.io/b/new.svg) ![](https://shvyac.github.io/b/sm0svx/svxlink.svg) - Advanced repeater controller software with EchoLink support for Linux, including the Qtel EchoLink client.
+- [RadioFoundry](https://radiofoundry.org/) ![](https://shvyac.github.io/b/new.svg) ![](https://shvyac.github.io/b/RadioFoundry/RadioFoundry.svg) - Free MIT-licensed multi-mode firmware for low-cost DMR radios (DMR Tier II/III, P25, NXDN, YSF, FM, APRS) with a browser-based web installer and codeplug editor. ([GitHub](https://github.com/RadioFoundry/RadioFoundry))
+- [SvxLink](https://github.com/sm0svx/svxlink) ![](https://shvyac.github.io/b/sm0svx/svxlink.svg) - Advanced repeater controller software with EchoLink support for Linux, including the Qtel EchoLink client.
 
 ---
 
@@ -127,7 +130,7 @@ Automatic Packet Reporting System and related TNCs.
 - [Pat](https://getpat.io/) ![](https://shvyac.github.io/b/la5nta/pat.svg) - Cross-platform Winlink email client (Go) with web UI; supports AX.25 packet, ARDOP, VARA, and PACTOR; reached v1.0 in 2026. ([GitHub](https://github.com/la5nta/pat))
 - [APRSdroid](https://github.com/ge0rg/aprsdroid) ![](https://shvyac.github.io/b/ge0rg/aprsdroid.svg) - APRS client for Android.
 - [APRS Track Direct](https://github.com/qvarforth/trackdirect) ![](https://shvyac.github.io/b/qvarforth/trackdirect.svg) - Tools to run your own APRS website.
-- [Xastir](https://github.com/Xastir/Xastir) ![](https://shvyac.github.io/b/new.svg) ![](https://shvyac.github.io/b/Xastir/Xastir.svg) - Long-running open-source APRS client for Linux / macOS / FreeBSD with mapping, messaging, weather and GPS support.
+- [Xastir](https://github.com/Xastir/Xastir) ![](https://shvyac.github.io/b/Xastir/Xastir.svg) - Long-running open-source APRS client for Linux / macOS / FreeBSD with mapping, messaging, weather and GPS support.
 
 ---
 
@@ -171,7 +174,7 @@ Automatic Packet Reporting System and related TNCs.
 - [IARU HF World Championship](https://www.arrl.org/iaru-hf-championship) - Annual IARU HF event (often hosted via ARRL pages).
 - [CQ World Wide DX Contest](https://www.cqww.com/) - Major DX contest series (CW / SSB / RTTY).
 - [N1MM Logger+](https://n1mmwp.hamdocs.com/) - Widely used free Windows contest logger for CW, phone, and digital modes.
-- [Not1MM](https://github.com/mbridak/not1mm) ![](https://shvyac.github.io/b/new.svg) ![](https://shvyac.github.io/b/mbridak/not1mm.svg) - Open-source amateur radio contest logger for Linux and macOS (Python / Qt); a not-N1MM alternative.
+- [Not1MM](https://github.com/mbridak/not1mm) ![](https://shvyac.github.io/b/mbridak/not1mm.svg) - Open-source amateur radio contest logger for Linux and macOS (Python / Qt); a not-N1MM alternative.
 - [JARL contests (Japanese)](https://www.jarl.org/) - National contest calendar and rules via JARL.
 
 ---

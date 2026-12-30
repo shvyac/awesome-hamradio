@@ -61,6 +61,7 @@
 - [Gqrx（英語）](https://www.gqrx.dk/) ![](https://shvyac.github.io/b/gqrx-sdr/gqrx.svg) - GNU Radio と Qt ベースのオープンソース SDR 受信機。（[GitHub](https://github.com/gqrx-sdr/gqrx)）
 - [CubicSDR（英語）](https://cubicsdr.com/) ![](https://shvyac.github.io/b/cjcliffe/CubicSDR.svg) - クロスプラットフォーム SDR アプリ。（[GitHub](https://github.com/cjcliffe/CubicSDR)）
 - [OpenWebRX+（英語）](https://fms.komkon.org/OWRX/) ![](https://shvyac.github.io/b/luarvique/openwebrx.svg) - OpenWebRX の拡張フォーク。ブラウザから使える複数ユーザー対応 SDR 受信機で、多数のデコーダを内蔵。（[GitHub](https://github.com/luarvique/openwebrx)）
+- [SDROxide（英語）](https://github.com/dividebysandwich/sdroxide) ![](https://shvyac.github.io/b/new.svg) ![](https://shvyac.github.io/b/dividebysandwich/sdroxide.svg) - Rust 製のオープンソースのネイティブ SDR クライアント。CAT／TCI／HPSDR／RTL-SDR／SoapySDR／SDRplay などに対応し、Web リモート UI（WASM）、FT8・RTTY・PSK・SSTV・FreeDV、CW スキマー、ログブック、Winlink、衛星モードを内蔵。
 - [Antennaut（英語）](https://antennaut.com) - 約300のデコーダ（FT8、APRS、DMR、ADS-B、衛星など）、ログブック、地図を備えた無料の SDR 受信アプリ。オフラインで動作し、Chrome / Edge または Windows / macOS / Linux アプリで使える。
 - [SoapySDR（英語）](https://github.com/pothosware/SoapySDR) ![](https://shvyac.github.io/b/pothosware/SoapySDR.svg) - ベンダー非依存の SDR サポートライブラリ（ハードウェア抽象化）。
 - [RTL-SDR Blog（英語）](https://www.rtl-sdr.com/) - 安価な RTL2832U ドングル周辺のニュース・チュートリアル・ドライバ。
@@ -74,12 +75,13 @@
 HF／VHF で人気の弱信号・キーボード系モード。
 
 - [WSJT-X（英語）](https://wsjtx.github.io/wsjtx/) ![](https://shvyac.github.io/b/WSJTX/wsjtx.svg) - FT8、FT4、WSPR、JT65、Q65、MSK144 などの公式ホーム（K1JT／WSJT 開発チーム）。2026 年からの 3.x 系で FT8 並列デコードや全二重運用に対応。（[Downloads](https://wsjtx.github.io/wsjtx/downloads.html)）·（[GitHub](https://github.com/WSJTX/wsjtx)）
+- [JTDX（英語）](https://github.com/jtdx-project/jtdx) ![](https://shvyac.github.io/b/new.svg) ![](https://shvyac.github.io/b/jtdx-project/jtdx.svg) - WSJT-X の人気オープンソース派生版。FT8／FT4／JT65／JT9 に対応し、混雑した HF バンドでの高感度な微弱信号デコードで知られる。
 - [FT4／FT8 プロトコル解説（QEX）（英語）](https://wsjt.sourceforge.io/FT4_FT8_QEX.pdf) - FT4／FT8 の設計メモ。
 - [JS8Call（英語）](https://js8call.com/) ![](https://shvyac.github.io/b/JS8Call-improved/JS8Call-improved.svg) - FT8 系の堅牢な FSK 層をベースにしたキーボード・メッセージング。現在は JS8Call-Improved チームが開発を継承（オリジナルのリポジトリはアーカイブ済み）し、3.x 系を公開中。（[GitHub](https://github.com/JS8Call-improved/JS8Call-improved)）
 - [MSHV（英語）](http://lz2hv.org/mshv) - LZ2HV 作の無料・オープンソース（GPLv3）デジタルモードソフト。Windows／Linux 対応。FT8／FT4、MSK144、Q65、JT65 などに対応し、FT8 の複数同時交信も可能。（[SourceForge](https://sourceforge.net/projects/mshv/)）
 - [fldigi（英語）](http://www.w1hkj.com/) - PSK、RTTY、Olivia、CW など多モードのデジタルモデム群（W1HKJ）。
 - [FreeDV（英語）](https://freedv.org/) ![](https://shvyac.github.io/b/freedv/freedv-gui.svg) - 一般的な SSB 機で使えるオープンソースの HF デジタル音声。機械学習ベースの RADE モードを含む。（[GitHub](https://github.com/freedv/freedv-gui)）
-- [FreeDATA（英語）](https://github.com/DJ2LS/FreeDATA) ![](https://shvyac.github.io/b/new.svg) ![](https://shvyac.github.io/b/DJ2LS/FreeDATA.svg) - codec2 データモデムで HF 上のファイル・メッセージ送受信を行う、無料のオープンソース・マルチプラットフォームアプリ。
+- [FreeDATA（英語）](https://github.com/DJ2LS/FreeDATA) ![](https://shvyac.github.io/b/DJ2LS/FreeDATA.svg) - codec2 データモデムで HF 上のファイル・メッセージ送受信を行う、無料のオープンソース・マルチプラットフォームアプリ。
 - [GridTracker（英語）](https://gridtracker.org/) - WSJT-X／JTDX 系のマップ・アラート・ログ連携コンパニオン。（[Docs](https://docs.gridtracker.org/latest/)）
 - [M17 Project（英語）](https://m17project.org/) - VHF／UHF の音声・データ向けオープンソース・デジタル無線プロトコル（Codec 2）。オープンハードウェアやゲートウェイソフトも開発。
 - [OpenRTX（英語）](https://openrtx.org/) ![](https://shvyac.github.io/b/OpenRTX/OpenRTX.svg) - ハンディ機（TYT MD-380／390、Module17 など）向けのモジュール型オープンソース・ファームウェア。M17 をネイティブにサポート。（[GitHub](https://github.com/OpenRTX/OpenRTX)）
@@ -113,7 +115,8 @@ HF／VHF で人気の弱信号・キーボード系モード。
 - [Hamlib（英語）](https://hamlib.github.io/) ![](https://shvyac.github.io/b/Hamlib/Hamlib.svg) - 多くのアプリが使うポータブルなリグ制御ライブラリと `rigctl`／`rigctld`。（[GitHub](https://github.com/Hamlib/Hamlib)）
 - [flrig（英語）](http://www.w1hkj.com/) - fldigi 向けリグ制御コンパニオン（XML-RPC／CAT）。
 - [qdmr（英語）](https://dm3mat.de/software/qdmr/) ![](https://shvyac.github.io/b/hmatuschek/qdmr.svg) - 多数の低価格 DMR（および M17）無線機向けオープンソースのコードプラグ編集・書き込みツール（Linux／macOS／Windows）。（[GitHub](https://github.com/hmatuschek/qdmr)）
-- [SvxLink（英語）](https://github.com/sm0svx/svxlink) ![](https://shvyac.github.io/b/new.svg) ![](https://shvyac.github.io/b/sm0svx/svxlink.svg) - EchoLink 対応の高機能リピータコントローラ（Linux、Qtel EchoLink クライアント付き）。
+- [RadioFoundry（英語）](https://radiofoundry.org/) ![](https://shvyac.github.io/b/new.svg) ![](https://shvyac.github.io/b/RadioFoundry/RadioFoundry.svg) - 低価格 DMR 無線機向けの無料（MIT ライセンス）マルチモードファームウェア（DMR Tier II/III、P25、NXDN、YSF、FM、APRS）。ブラウザ上の Web インストーラとコードプラグエディタ付き。（[GitHub](https://github.com/RadioFoundry/RadioFoundry)）
+- [SvxLink（英語）](https://github.com/sm0svx/svxlink) ![](https://shvyac.github.io/b/sm0svx/svxlink.svg) - EchoLink 対応の高機能リピータコントローラ（Linux、Qtel EchoLink クライアント付き）。
 
 ---
 
@@ -127,7 +130,7 @@ Automatic Packet Reporting System と関連 TNC。
 - [Pat（英語）](https://getpat.io/) ![](https://shvyac.github.io/b/la5nta/pat.svg) - Go 製のクロスプラットフォーム Winlink メールクライアント（Web UI）。AX.25 パケット、ARDOP、VARA、PACTOR に対応し、2026 年に v1.0 に到達。（[GitHub](https://github.com/la5nta/pat)）
 - [APRSdroid（英語）](https://github.com/ge0rg/aprsdroid) ![](https://shvyac.github.io/b/ge0rg/aprsdroid.svg) - Android 向け APRS クライアント。
 - [APRS Track Direct（英語）](https://github.com/qvarforth/trackdirect) ![](https://shvyac.github.io/b/qvarforth/trackdirect.svg) - 独自 APRS サイト構築用ツール。
-- [Xastir（英語）](https://github.com/Xastir/Xastir) ![](https://shvyac.github.io/b/new.svg) ![](https://shvyac.github.io/b/Xastir/Xastir.svg) - Linux / macOS / FreeBSD 向けの老舗オープンソース APRS クライアント。地図表示、メッセージ、気象、GPS に対応。
+- [Xastir（英語）](https://github.com/Xastir/Xastir) ![](https://shvyac.github.io/b/Xastir/Xastir.svg) - Linux / macOS / FreeBSD 向けの老舗オープンソース APRS クライアント。地図表示、メッセージ、気象、GPS に対応。
 
 ---
 
@@ -171,7 +174,7 @@ Automatic Packet Reporting System と関連 TNC。
 - [IARU HF World Championship（英語）](https://www.arrl.org/iaru-hf-championship) - 年次 IARU HF コンテスト（ARRL ページ経由が多い）。
 - [CQ World Wide DX Contest（英語）](https://www.cqww.com/) - 大型 DX コンテストシリーズ（CW／SSB／RTTY）。
 - [N1MM Logger+（英語）](https://n1mmwp.hamdocs.com/) - CW・フォーン・デジタル対応で世界的に定番の無料 Windows コンテストロガー。
-- [Not1MM（英語）](https://github.com/mbridak/not1mm) ![](https://shvyac.github.io/b/new.svg) ![](https://shvyac.github.io/b/mbridak/not1mm.svg) - Linux / macOS 向けのオープンソース・コンテストロガー（Python / Qt）。N1MM 風の使い勝手の代替。
+- [Not1MM（英語）](https://github.com/mbridak/not1mm) ![](https://shvyac.github.io/b/mbridak/not1mm.svg) - Linux / macOS 向けのオープンソース・コンテストロガー（Python / Qt）。N1MM 風の使い勝手の代替。
 - [JARL コンテスト](https://www.jarl.org/) - 国内コンテストの日程・規約は JARL サイトを参照。
 
 ---

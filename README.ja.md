@@ -61,6 +61,7 @@
 - [Gqrx（英語）](https://www.gqrx.dk/) ![](https://shvyac.github.io/b/gqrx-sdr/gqrx.svg) - GNU Radio と Qt ベースのオープンソース SDR 受信機。（[GitHub](https://github.com/gqrx-sdr/gqrx)）
 - [CubicSDR（英語）](https://cubicsdr.com/) ![](https://shvyac.github.io/b/cjcliffe/CubicSDR.svg) - クロスプラットフォーム SDR アプリ。（[GitHub](https://github.com/cjcliffe/CubicSDR)）
 - [OpenWebRX+（英語）](https://fms.komkon.org/OWRX/) ![](https://shvyac.github.io/b/luarvique/openwebrx.svg) - OpenWebRX の拡張フォーク。ブラウザから使える複数ユーザー対応 SDR 受信機で、多数のデコーダを内蔵。（[GitHub](https://github.com/luarvique/openwebrx)）
+- [Antennaut（英語）](https://antennaut.com) - 約300のデコーダ（FT8、APRS、DMR、ADS-B、衛星など）、ログブック、地図を備えた無料の SDR 受信アプリ。オフラインで動作し、Chrome / Edge または Windows / macOS / Linux アプリで使える。
 - [SoapySDR（英語）](https://github.com/pothosware/SoapySDR) ![](https://shvyac.github.io/b/pothosware/SoapySDR.svg) - ベンダー非依存の SDR サポートライブラリ（ハードウェア抽象化）。
 - [RTL-SDR Blog（英語）](https://www.rtl-sdr.com/) - 安価な RTL2832U ドングル周辺のニュース・チュートリアル・ドライバ。
 - [Osmocom rtl-sdr（英語）](https://osmocom.org/projects/rtl-sdr/wiki) - 定番の RTL2832U オープンソース SDR スタック。

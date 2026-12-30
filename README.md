@@ -61,6 +61,7 @@ Receive (and often transmit) software and hardware ecosystems.
 - [Gqrx](https://www.gqrx.dk/) ![](https://shvyac.github.io/b/gqrx-sdr/gqrx.svg) - Open-source SDR receiver powered by GNU Radio and Qt. ([GitHub](https://github.com/gqrx-sdr/gqrx))
 - [CubicSDR](https://cubicsdr.com/) ![](https://shvyac.github.io/b/cjcliffe/CubicSDR.svg) - Cross-platform SDR application. ([GitHub](https://github.com/cjcliffe/CubicSDR))
 - [OpenWebRX+](https://fms.komkon.org/OWRX/) ![](https://shvyac.github.io/b/luarvique/openwebrx.svg) - Extended fork of OpenWebRX: browser-based multi-user SDR receiver with many built-in decoders. ([GitHub](https://github.com/luarvique/openwebrx))
+- [Antennaut](https://antennaut.com) - Free SDR receiver with nearly 300 decoders (FT8, APRS, DMR, ADS-B, satellites and more), a logbook and maps; works offline in Chrome / Edge or as a Windows / macOS / Linux app.
 - [SoapySDR](https://github.com/pothosware/SoapySDR) ![](https://shvyac.github.io/b/pothosware/SoapySDR.svg) - Vendor- and platform-neutral SDR support library (hardware abstraction).
 - [RTL-SDR Blog](https://www.rtl-sdr.com/) - News, tutorials, and drivers around low-cost RTL2832U dongles.
 - [Osmocom rtl-sdr](https://osmocom.org/projects/rtl-sdr/wiki) - Classic open-source RTL2832U SDR stack.

@@ -149,6 +149,7 @@ Automatic Packet Reporting System and related TNCs.
 - [EZNEC](https://eznec.com/) - Graphical NEC antenna modeling; now a free download (EZNEC Pro/2 v6), no longer sold or supported since W7EL retired.
 - [AntennaSim](https://ea1fuo.github.io/AntennaSim/) ![](https://shvyac.github.io/b/EA1FUO/AntennaSim.svg) - Free browser-based NEC2 antenna simulator (new in 2026): 3D radiation patterns, SWR / impedance / Smith charts, optimizer, NanoVNA .s1p overlay; runs fully in WebAssembly or via Docker. ([GitHub](https://github.com/EA1FUO/AntennaSim))
 - [NanoVNA-Saver](https://github.com/NanoVNA-Saver/nanovna-saver) ![](https://shvyac.github.io/b/NanoVNA-Saver/nanovna-saver.svg) - Cross-platform desktop app for capturing, displaying, and saving NanoVNA sweeps (Smith chart, SWR, return loss, calibration, Touchstone export).
+- [tosmithchart](https://tosmithchart.com/) - Free browser-based Smith chart for NanoVNA `.s1p` files and pasted impedance tables, with SWR, return loss, and L-C matching; also available in Japanese.
 - [PSK Reporter](https://pskreporter.info/) - Near-real-time digimode reception reports — great for checking antennas and propagation.
 - [DXLook](https://dxlook.com/) - Free web map of HF / VHF spots from PSK Reporter, WSPRnet, RBN, and DX clusters, with MUF, VOACAP, and space-weather views; no account needed.
 - [VOACAP Online](https://www.voacap.com/hf/) - HF propagation prediction (Point-to-Point and coverage tools).

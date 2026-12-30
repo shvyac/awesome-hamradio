@@ -148,6 +148,7 @@ Automatic Packet Reporting System と関連 TNC。
 - [EZNEC（英語）](https://eznec.com/) - グラフィカルな NEC アンテナモデリング。作者 W7EL の引退に伴い販売・サポートを終了し、現在は無料配布（EZNEC Pro/2 v6）。
 - [AntennaSim（英語）](https://ea1fuo.github.io/AntennaSim/) ![](https://shvyac.github.io/b/EA1FUO/AntennaSim.svg) - ブラウザで動く無料の NEC2 アンテナシミュレーター（2026 年登場）。3D 放射パターン、SWR／インピーダンス／スミスチャート、最適化、NanoVNA の .s1p 重ね表示に対応。WebAssembly 単体または Docker で動作。（[GitHub](https://github.com/EA1FUO/AntennaSim)）
 - [NanoVNA-Saver（英語）](https://github.com/NanoVNA-Saver/nanovna-saver) ![](https://shvyac.github.io/b/NanoVNA-Saver/nanovna-saver.svg) - NanoVNA の測定データを取得・表示・保存するクロスプラットフォームのデスクトップアプリ（スミスチャート、SWR、リターンロス、校正、Touchstone 出力）。
+- [tosmithchart](https://tosmithchart.com/ja/) - NanoVNA の `.s1p` ファイルや貼り付けたインピーダンス表を表示する無料のブラウザ版スミスチャート（SWR、リターンロス、L-C 整合）。
 - [PSK Reporter（英語）](https://pskreporter.info/) - デジタルモードのほぼリアルタイム受信レポート。アンテナ・伝搬の確認に便利。
 - [DXLook（日本語対応）](https://dxlook.com/?lang=ja) - PSK Reporter、WSPRnet、RBN、DX クラスタのスポットを地図に表示する無料の Web アプリ（HF／VHF）。MUF、VOACAP、宇宙天気も確認可能。アカウント不要。
 - [VOACAP Online（英語）](https://www.voacap.com/hf/) - HF 伝搬予測（地点間・カバレッジ）。

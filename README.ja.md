@@ -76,6 +76,7 @@ HF／VHF で人気の弱信号・キーボード系モード。
 - [WSJT-X（英語）](https://wsjtx.github.io/wsjtx/) ![](https://shvyac.github.io/b/WSJTX/wsjtx.svg) - FT8、FT4、WSPR、JT65、Q65、MSK144 などの公式ホーム（K1JT／WSJT 開発チーム）。2026 年からの 3.x 系で FT8 並列デコードや全二重運用に対応。（[Downloads](https://wsjtx.github.io/wsjtx/downloads.html)）·（[GitHub](https://github.com/WSJTX/wsjtx)）
 - [FT4／FT8 プロトコル解説（QEX）（英語）](https://wsjt.sourceforge.io/FT4_FT8_QEX.pdf) - FT4／FT8 の設計メモ。
 - [JS8Call（英語）](https://js8call.com/) ![](https://shvyac.github.io/b/JS8Call-improved/JS8Call-improved.svg) - FT8 系の堅牢な FSK 層をベースにしたキーボード・メッセージング。現在は JS8Call-Improved チームが開発を継承（オリジナルのリポジトリはアーカイブ済み）し、3.x 系を公開中。（[GitHub](https://github.com/JS8Call-improved/JS8Call-improved)）
+- [MSHV（英語）](http://lz2hv.org/mshv) - LZ2HV 作の無料・オープンソース（GPLv3）デジタルモードソフト。Windows／Linux 対応。FT8／FT4、MSK144、Q65、JT65 などに対応し、FT8 の複数同時交信も可能。（[SourceForge](https://sourceforge.net/projects/mshv/)）
 - [fldigi（英語）](http://www.w1hkj.com/) - PSK、RTTY、Olivia、CW など多モードのデジタルモデム群（W1HKJ）。
 - [FreeDV（英語）](https://freedv.org/) ![](https://shvyac.github.io/b/freedv/freedv-gui.svg) - 一般的な SSB 機で使えるオープンソースの HF デジタル音声。機械学習ベースの RADE モードを含む。（[GitHub](https://github.com/freedv/freedv-gui)）
 - [FreeDATA（英語）](https://github.com/DJ2LS/FreeDATA) ![](https://shvyac.github.io/b/new.svg) ![](https://shvyac.github.io/b/DJ2LS/FreeDATA.svg) - codec2 データモデムで HF 上のファイル・メッセージ送受信を行う、無料のオープンソース・マルチプラットフォームアプリ。
@@ -84,6 +85,7 @@ HF／VHF で人気の弱信号・キーボード系モード。
 - [OpenRTX（英語）](https://openrtx.org/) ![](https://shvyac.github.io/b/OpenRTX/OpenRTX.svg) - ハンディ機（TYT MD-380／390、Module17 など）向けのモジュール型オープンソース・ファームウェア。M17 をネイティブにサポート。（[GitHub](https://github.com/OpenRTX/OpenRTX)）
 - [ft8_lib（英語）](https://github.com/kgoba/ft8_lib) ![](https://shvyac.github.io/b/kgoba/ft8_lib.svg) - FT8 エンコード／デコード向け軽量 C ライブラリ。
 - [Morse Code Translator（英語）](https://translatorcodemorse.com/) - ブラウザ上のモールス符号化／復号（テキスト・音声・画像）。
+- [Online Morse Code（英語）](https://onlinemorsecode.com/) - ブラウザで使える無料のモールス符号変換ツール。速度を調整できる CW 音声、WAV ダウンロード、音声の解読、印刷用の符号表、学習ガイドを備える。
 - [CWTrainerZero（英語）](https://github.com/gregweir/CWTrainerZero) - Linux 搭載 Cardputer Zero 向けのオフライン・モールス受信練習。
 
 ---

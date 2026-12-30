@@ -82,7 +82,7 @@ HF／VHF で人気の弱信号・キーボード系モード。
 - [M17 Project（英語）](https://m17project.org/) - VHF／UHF の音声・データ向けオープンソース・デジタル無線プロトコル（Codec 2）。オープンハードウェアやゲートウェイソフトも開発。
 - [OpenRTX（英語）](https://openrtx.org/) ![](https://shvyac.github.io/b/OpenRTX/OpenRTX.svg) - ハンディ機（TYT MD-380／390、Module17 など）向けのモジュール型オープンソース・ファームウェア。M17 をネイティブにサポート。（[GitHub](https://github.com/OpenRTX/OpenRTX)）
 - [ft8_lib（英語）](https://github.com/kgoba/ft8_lib) ![](https://shvyac.github.io/b/kgoba/ft8_lib.svg) - FT8 エンコード／デコード向け軽量 C ライブラリ。
-- [Morse Code World（英語）](https://morsecodeworld.com/) - ブラウザ上のモールス符号化／復号（テキスト・音声・画像）。
+- [Morse Code Translator（英語）](https://translatorcodemorse.com/) - ブラウザ上のモールス符号化／復号（テキスト・音声・画像）。
 - [CWTrainerZero（英語）](https://github.com/gregweir/CWTrainerZero) - Linux 搭載 Cardputer Zero 向けのオフライン・モールス受信練習。
 
 ---
